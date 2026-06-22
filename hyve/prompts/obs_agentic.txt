@@ -1,0 +1,29 @@
+You are currently in the "Observation" stage, Code Generation and Execution step.
+
+Observation Plan:
+{plan_json}
+
+You have access to three tools:
+- `list_directory(path)` - list files in a directory on the analysis server
+- `read_file(path)` - read the full contents of a file on the analysis server
+- `execute_python(code)` - execute Python code in the pre-configured execution environment
+
+The execution environment has the following in scope:
+- `model`: a `HookedTransformer` - use `model(input)` for a forward pass or `model.run_with_cache(input)` to get logits and an `ActivationCache` of all intermediate activations
+- {tokenizer_doc}
+- {decode_doc}
+- Standard imports: `torch`, `numpy as np`, `torch.nn.functional as F`, `ActivationCache`
+
+Recommended steps (use your judgement - tool calls are optional):
+1. Call `list_directory('sandbox_codes')` to discover available tool files on the server.
+2. Based on the directory listing, call `read_file` on the file most relevant to your observation task to learn the available function signatures. The helper functions are already defined directly in the execution environment - call them by name without any import statements.
+3. Generate executable code for observation and call `execute_python` with your observation code. Requirements:
+   - Your code should implement the steps described in the plan above.
+   - Assign all necessary outputs in a variable (dict) named `result`. Do not print anything.
+   - Each `execute_python` call runs in a fresh namespace; variables, imports, and state do not persist across calls. Make every call self-contained.
+   - Do not perform any causal interventions (no ablations, patching, or interchange).
+   - You have up to {max_execute_rounds} attempts to call `execute_python`. If your code returns an error, read the traceback carefully, identify the root cause, and fix it in your next attempt. Plan your code carefully before the first attempt.
+
+{agentic_notes}When you have gathered sufficient evidence to characterize {comp}, respond with the following JSON and nothing else:
+
+{output_example}

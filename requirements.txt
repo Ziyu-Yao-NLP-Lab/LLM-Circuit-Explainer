@@ -1,0 +1,10 @@
+torch
+transformer_lens
+huggingface_hub
+numpy
+openai
+anthropic
+google-genai
+langgraph
+langchain-core
+python-dotenv

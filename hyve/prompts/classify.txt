@@ -1,0 +1,19 @@
+You are now in the Taxonomy Classification stage. All components have been analyzed. Assign each circuit component a functional role tag from the taxonomy below, based on its validated hypothesis.
+
+Taxonomy:
+{taxonomy}
+
+Validated Hypotheses:
+{hyp_str}
+
+Instructions:
+1. Assign exactly one tag per component based on the validated hypothesis and taxonomy definitions.
+2. When tags overlap, choose based on the component's functional input-output behavior: how many distinct signals it uses, whether it produces a binary flag or a non-binary value, and whether information is summarized across positions or copied between positions.
+3. Write a concise 1-sentence description of what the component does in the context of this specific task. Ground it in the hypothesis, not the taxonomy definition.
+4. Do not output anything outside the JSON.
+
+Respond with the following JSON object exactly:
+
+```json
+{class_template_example}
+```

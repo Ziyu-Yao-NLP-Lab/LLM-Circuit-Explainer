@@ -1,0 +1,16 @@
+{
+    "task": {
+        "id": "gpt2_demo",
+        "summary": "Next-token prediction on short English prompts. The behavior of interest is the next-token prediction at the final prompt position.",
+        "provider": "byo",
+        "model": "gpt2",
+        "examples": [
+            {"prompt": "The capital of France is", "answer": " Paris"},
+            {"prompt": "The opposite of hot is", "answer": " cold"}
+        ]
+    },
+    "components": [
+        {"id": "L6_MLP", "hook": "blocks.6.hook_mlp_out", "layer": 6, "head": null},
+        {"id": "L9_MLP", "hook": "blocks.9.hook_mlp_out", "layer": 9, "head": null}
+    ]
+}

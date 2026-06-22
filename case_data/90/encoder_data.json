@@ -1,0 +1,29 @@
+{
+  "bos_token": "BOS",
+  "is_categorical": true,
+  "input_encoding_map": {
+    "-": 0,
+    "BOS": 1,
+    "J": 2,
+    "LB": 3,
+    "PAD": 4,
+    "TPSI": 5,
+    "V": 6,
+    "b": 7,
+    "findme": 8,
+    "no": 9,
+    "oCLrZaW": 10,
+    "poiVg": 11
+  },
+  "output_decoding_map": {
+    "0": "-",
+    "1": "J",
+    "2": "LB",
+    "3": "TPSI",
+    "4": "V",
+    "5": "b",
+    "6": "no",
+    "7": "oCLrZaW",
+    "8": "poiVg"
+  }
+}

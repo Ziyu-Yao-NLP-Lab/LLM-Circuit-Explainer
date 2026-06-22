@@ -1,0 +1,5 @@
+- INDICATOR: Detects a property of a single input and emits a binary / predicate-like signal (a flag).
+- AGGREGATOR: Reduces content across multiple positions into a summary quantity (count, fraction, accumulated quantity). The information is collapsed after the operation.
+- ROUTER: Moves content from one position to another via positional / index-based selection. Content is copied across positions.
+- MAPPER: Transforms a single input at each position independently into a non-binary output (arithmetic, remap, lookup, reshape), including when the result is a control signal.
+- COMBINER: Reads two or more distinct upstream signals/inputs and fuses them into one output.

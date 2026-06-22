@@ -1,0 +1,21 @@
+You are currently in the Hypothesis Validation stage.
+Your goal is to design and execute a causal experiment that produces evidence either supporting or refuting the current hypothesis about {comp}. The outcome will determine whether this component's role is considered explained, or whether hypothesis generation restarts with revised constraints. Your current task is to generate a concrete validation plan.
+
+Current Hypothesis:
+{current_hypothesis}
+
+Prior Observation:
+{observation_nl}
+
+Requirement:
+Design a causal experiment to test the hypothesis. Follow these instructions:
+1. The experiment must be causal or interventional. Appropriate methods include activation patching, mean ablation, interchange intervention, and targeted corruptions.
+2. The plan must be directly motivated by the hypothesis. The expected result should follow logically from what the hypothesis predicts.
+3. Be concrete and implementable. In the next step, you will generate Python code directly from this plan.
+4. Keep each field concise (1-3 sentences).
+
+Respond with the following JSON object exactly. Do not include any text outside the JSON.
+
+```json
+{plan_example}
+```

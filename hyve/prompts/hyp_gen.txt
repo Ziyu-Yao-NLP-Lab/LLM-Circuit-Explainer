@@ -1,0 +1,19 @@
+You are currently in the Hypothesis Generation stage.
+Based on the observation collected in the previous stage (if available) and the task context provided in the system prompt, your goal is to propose a precise, falsifiable hypothesis about the functional role of {comp} in the circuit.
+Prior Observation:
+{observation_nl}
+
+Previously Refuted Hypotheses (if any):
+{refuted_str}
+
+Instructions:
+1. Your hypothesis must be grounded in the prior observation. Do not contradict observed evidence.
+2. If previous hypotheses were refuted, explicitly address why they failed and constrain the new proposal accordingly.
+3. A good hypothesis specifies: (a) what the component computes, (b) which input positions/tokens it operates on, (c) what it contributes downstream.
+4. Use language that reflects this is a testable claim (e.g., "we hypothesize that...").
+
+Respond with the following JSON object exactly. Do not include any text outside the JSON.
+
+```json
+{hyp_example}
+```

@@ -1,0 +1,12 @@
+You are now in the Role Description stage. All components have been analyzed.
+
+Evidence by Component:
+{evidence}
+
+Write a natural-language role description for each component. Each description should state what the component appears to do in this circuit, grounded in the validated evidence. If a component is marked unsupported, say its role remains unsupported rather than presenting its hypothesis as validated.
+
+Respond with the following JSON object exactly and no extra text:
+
+```json
+{role_template_example}
+```

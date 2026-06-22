@@ -1,0 +1,28 @@
+{
+  "task": {
+    "id": "llama3_8b_abc",
+    "name": "A+B+C arithmetic",
+    "summary": "Three-operand addition. The model is evaluated on the exact raw prompt strings, e.g. \"23 + 17 + 19 = \", and the behavior of interest is the next-token prediction at the final prompt position. Operands A, B, C are in the range {0..100}, so the answer belongs to {0..999}; use prompts within this range when generating your own test inputs.",
+    "provider": "byo",
+    "model": "meta-llama/Meta-Llama-3-8B",
+    "examples": [
+      {"prompt": "23 + 17 + 19 = ", "answer": "59"},
+      {"prompt": "42 + 31 + 26 = ", "answer": "99"},
+      {"prompt": "58 + 14 + 33 = ", "answer": "105"},
+      {"prompt": "71 + 12 + 45 = ", "answer": "128"},
+      {"prompt": "16 + 27 + 38 = ", "answer": "81"}
+    ]
+  },
+  "components": [
+    {"id": "L15H3_ATTN", "hook": "blocks.15.attn.hook_z", "layer": 15, "head": 3},
+    {"id": "L15H13_ATTN", "hook": "blocks.15.attn.hook_z", "layer": 15, "head": 13},
+    {"id": "L15H31_ATTN", "hook": "blocks.15.attn.hook_z", "layer": 15, "head": 31},
+    {"id": "L16H1_ATTN", "hook": "blocks.16.attn.hook_z", "layer": 16, "head": 1},
+    {"id": "L16H21_ATTN", "hook": "blocks.16.attn.hook_z", "layer": 16, "head": 21},
+    {"id": "L20_MLP", "hook": "blocks.20.hook_mlp_out", "layer": 20, "head": null},
+    {"id": "L29_MLP", "hook": "blocks.29.hook_mlp_out", "layer": 29, "head": null},
+    {"id": "L31_MLP", "hook": "blocks.31.hook_mlp_out", "layer": 31, "head": null},
+    {"id": "L26H3_ATTN", "hook": "blocks.26.attn.hook_z", "layer": 26, "head": 3},
+    {"id": "L28H18_ATTN", "hook": "blocks.28.attn.hook_z", "layer": 28, "head": 18}
+  ]
+}
