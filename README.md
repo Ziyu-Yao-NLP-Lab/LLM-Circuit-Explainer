@@ -1,5 +1,9 @@
 # LLM-Circuit-Explainer
 
+Paper: https://arxiv.org/pdf/2606.24026
+
+Dataset: https://huggingface.co/datasets/Antik/AgenticInterpBench
+
 Code for **HyVE**, an LLM agent that explains localized transformer circuits. Given a circuit, the agent works through each component in an observation - hypothesis - validation loop and emits a per-component role description and a circuit-level summary.
 
 This repository contains the agent package (`hyve/`), example circuits (`circuits/`), a bring-your-own example (`examples/`), and the InterpBench per-case data (`case_data/`); the gold annotations live in the `Antik/AgenticInterpBench` HF dataset and download on first run. There are two separate tracks:
@@ -128,3 +132,19 @@ Listed in `requirements.txt` (`torch`, `transformer_lens`, `huggingface_hub`, `n
 `python-dotenv`); Python 3.10+.
 
 `requirements.txt` pins no torch build, so a plain install resolves to the default (CPU on most platforms). InterpBench models and GPT-2 run on CPU. Larger models (e.g. Llama-3-8B, bf16, ~16GB VRAM) need a CUDA build of torch and an `HF_TOKEN`. HyVE ships no launcher or scheduler integration; the GPU path is the same `python -m hyve.run --circuit ...` invocation under whatever GPU environment is provided.
+
+## Citation
+
+If you use this code, the benchmark, or the HyVE agent, please cite:
+
+```bibtex
+@misc{khan2026languagemodelagentshelpful,
+      title={Can Language Model Agents be Helpful Circuit Explainers in Mechanistic Interpretability?},
+      author={Ayan Antik Khan and Harsh Kohli and Yuekun Yao and Huan Sun and Ziyu Yao},
+      year={2026},
+      eprint={2606.24026},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2606.24026},
+}
+```
