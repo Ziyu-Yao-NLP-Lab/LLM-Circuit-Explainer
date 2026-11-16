@@ -1,6 +1,6 @@
 # LLM-Circuit-Explainer
 
-Paper: https://arxiv.org/pdf/2606.24026
+Paper: https://arxiv.org/pdf/2606.24026 (accepted to Findings of ACL: EMNLP 2026)
 
 Dataset: https://huggingface.co/datasets/Antik/AgenticInterpBench
 
@@ -138,13 +138,26 @@ Listed in `requirements.txt` (`torch`, `transformer_lens`, `huggingface_hub`, `n
 If you use this code, the benchmark, or the HyVE agent, please cite:
 
 ```bibtex
-@misc{khan2026languagemodelagentshelpful,
-      title={Can Language Model Agents be Helpful Circuit Explainers in Mechanistic Interpretability?},
-      author={Ayan Antik Khan and Harsh Kohli and Yuekun Yao and Huan Sun and Ziyu Yao},
-      year={2026},
-      eprint={2606.24026},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2606.24026},
+@inproceedings{khan-etal-2026-language,
+    title = "Can Language Model Agents be Helpful Circuit Explainers in Mechanistic Interpretability?",
+    author = "Khan, Ayan Antik  and
+      Kohli, Harsh  and
+      Yao, Yuekun  and
+      Sun, Huan  and
+      Yao, Ziyu",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.725/",
+    doi = "10.18653/2026.findings-emnlp.725",
+    pages = "15237--15261",
+    ISBN = "979-8-89176-462-0"
 }
+
 ```
